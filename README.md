@@ -15,4 +15,4 @@ During this project I took apart a MacBook, coded a game device which I also 3d 
 
 # Digital makerspace
 
-In this unit I worked on a flipper zero,
+In this unit I worked on a flipper zero and programmed an AI device.
